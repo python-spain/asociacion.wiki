@@ -1,4 +1,4 @@
-1. Socio hace transferencia y envía sus datos alta@es.python.org con asunto "Alta nuevo socio".
+1. Socio hace transferencia bancaria y envía sus datos alta@es.python.org con asunto "Alta nuevo socio".
 2. Tesorería comprueba pago.
 3. Tesorería domicilia futuros pagos, si procede.
 4. Tesorería informa a Secretaría de alta, para incluirla en próxima reunión de Junta.
