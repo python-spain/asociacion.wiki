@@ -35,7 +35,9 @@ TODO
 * Compartir carpeta Google Drive Junta Directiva.
 * Cambiar el correo de OReilly.
 * Entrar en el canal de asociaciones de la PSF.
-* Traspaso de poderes cuentas Discourse (comunidad.es.python.org)
+* Traspaso de poderes cuentas Discourse (comunidad.es.python.org):
+  - Marcar los nuevos usuarios como "Administrador" en su ficha de usuarios.
+  - Añadirlos al grupo "Junta" para que puedan ver los mensajes de ese tema.
 * Traspaso de poderes en cuentas de GitHub.
 * Traspaso de poderes Telegram socios y general.
 
