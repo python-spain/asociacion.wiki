@@ -33,6 +33,7 @@ TODO
   * Se necesita, por cada buzón, el email donde se enviará la nueva contraseña.
   * Con esto se tendrá acceso al buzón de mail donde están todos los correos de ese buzón en la Junta saliente.
 * Compartir carpeta Google Drive Junta Directiva.
+* Dar acceso a libro de socios en la app de Django.
 * Cambiar el correo de OReilly.
 * Entrar en el canal de asociaciones de la PSF.
 * Traspaso de poderes cuentas Discourse (comunidad.es.python.org):
