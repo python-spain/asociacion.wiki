@@ -7,4 +7,4 @@ Algunos aspectos en los que Python España puede ayudar a tu comunidad local:
 - Pago de la cuota de Meetup.com a través de la Red Pro de la Python Software Foundation.
 - Paquete que ayude en la organización de los PyDays. Por hacer, ver https://github.com/python-spain/asociacion/issues/27.
 
-Si te interesa cualquiera de estas ayudas ponte en contacto con la Junta a través de junta<at>lists.es.python.org.
+Si te interesa cualquiera de estas ayudas ponte en contacto con la Junta a través del mail "junta AT lists.es.python.org".
