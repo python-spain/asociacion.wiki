@@ -6,12 +6,14 @@ Ver los documentos enlazados [esta página](http://www.interior.gob.es/web/servi
 Una vez celebrada la Asamblea General y habiéndose aprobado la nueva Junta, en el plazo máximo de un mes:
 - Aprobar y firmar acta de la Asamblea General donde se eligió la Junta. Para evitar problemas, debería firmarse tanto por la secretaría saliente como la entrante.
 
-- La nueva Presidencia (por confirmar, ver[este artículo](https://hablemosdegestion.org/2016/02/09/quien-firma-la-renovacion-de-la-junta-directiva-en-una-asociacion/)) debe presentar en el Registro Nacional de Asociaciones (RNA) una solicitud de inscripción de Junta Directiva. Ver [este enlace](http://www.interior.gob.es/ca/web/servicios-al-ciudadano/asociaciones/inscripciones-registrales-de-las-asociaciones/inscripcion-de-la-identidad-de-los-titulares-de-la-junta-directiva-u-organo-de-representacion). Se ha de aportar lo siguiente¹:
+- La nueva Presidencia (por confirmar, ver [este artículo](https://hablemosdegestion.org/2016/02/09/quien-firma-la-renovacion-de-la-junta-directiva-en-una-asociacion/)) debe presentar en el Registro Nacional de Asociaciones (RNA) una solicitud de inscripción de Junta Directiva. Ver [este enlace](http://www.interior.gob.es/ca/web/servicios-al-ciudadano/asociaciones/inscripciones-registrales-de-las-asociaciones/inscripcion-de-la-identidad-de-los-titulares-de-la-junta-directiva-u-organo-de-representacion). Se ha de aportar lo siguiente¹:
  
   - Solicitud firmada por uno de los representantes de la asociación
   - Acta de la reunión, o certificado del acta, por la que se haya elegido a los titulares de la Junta directiva, que ha de contener los  nombres,  apellidos,  nacionalidad,  domicilio,  número  de  documento de identidad, la fecha de nombramiento y las firmas de  los  titulares  vigentes.  También  se  requerirán  las  firmas  de los  titulares  salientes  o,  en  su  defecto,  justificación  sobre  la imposibilidad de aportarlas.
 
 Nota: La Junta entrante tiene validez desde el momento en el que se aprueba oficialmente el acta en el que es elegida. No es necesario esperar al cambio en el RNA para que la Junta entrante se pueda reunir y sus acuerdos sean válidos.
+
+Este trámite lo puede hacer la gestoría que tenemos contratada.
 
 # Firma electrónica de representante
 - Una vez resuelta favorablemente la solicitud anterior, la nueva Junta puede pedir al RNA un certificado que acredite la composición de la Junta Directiva.
