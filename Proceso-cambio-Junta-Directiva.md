@@ -6,7 +6,7 @@ Ver los documentos enlazados [esta página](http://www.interior.gob.es/web/servi
 Una vez celebrada la Asamblea General y habiéndose aprobado la nueva Junta, en el plazo máximo de un mes:
 - Aprobar y firmar acta de la Asamblea General donde se eligió la Junta. Para evitar problemas, debería firmarse tanto por la secretaría saliente como la entrante.
 
-- La nueva Presidencia (por confirmar, ver [este artículo](https://hablemosdegestion.org/2016/02/09/quien-firma-la-renovacion-de-la-junta-directiva-en-una-asociacion/)) debe presentar en el Registro Nacional de Asociaciones (RNA) una solicitud de inscripción de Junta Directiva. Ver [este enlace](http://www.interior.gob.es/ca/web/servicios-al-ciudadano/asociaciones/inscripciones-registrales-de-las-asociaciones/inscripcion-de-la-identidad-de-los-titulares-de-la-junta-directiva-u-organo-de-representacion). Se ha de aportar lo siguiente¹:
+- La nueva Presidencia (por confirmar, ver [este artículo](https://hablemosdegestion.org/2016/02/09/quien-firma-la-renovacion-de-la-junta-directiva-en-una-asociacion/)) debe presentar en el Registro Nacional de Asociaciones (RNA) una solicitud de inscripción de Junta Directiva. Ver [este enlace](http://www.interior.gob.es/ca/web/servicios-al-ciudadano/asociaciones/inscripciones-registrales-de-las-asociaciones/inscripcion-de-la-identidad-de-los-titulares-de-la-junta-directiva-u-organo-de-representacion). Se ha de aportar lo siguiente:
  
   - Solicitud firmada por uno de los representantes de la asociación
   - Acta de la reunión, o certificado del acta, por la que se haya elegido a los titulares de la Junta directiva, que ha de contener los  nombres,  apellidos,  nacionalidad,  domicilio,  número  de  documento de identidad, la fecha de nombramiento y las firmas de  los  titulares  vigentes.  También  se  requerirán  las  firmas  de los  titulares  salientes  o,  en  su  defecto,  justificación  sobre  la imposibilidad de aportarlas.
@@ -22,18 +22,11 @@ Este trámite lo puede hacer la gestoría que tenemos contratada.
 # Cambiar personas apoderadas en el banco
 TODO
 
-
-¹Las solicitudes al Registro Nacional de Asociaciones (RNA) se dirigirán a la Secretaría General Técnica del Ministerio del Interior (Subdirección General de Asociaciones, Archivos y Documentación), calle Amador de los Ríos, nº 7, 28010 Madrid, y se podrán presentar: 
-*  En el Registro General del Ministerio del Interior. En los registros de las Delegaciones o Subdelegaciones de Gobierno. 
-* En  los  registros  de  cualquier  otro  órgano  administrativo  que  pertenezca a la Administración General del Estado, a la Admi-nistración  de  las  comunidades  autónomas,  o  a  las  entidades  que integran la Administración Local si, en este último caso, se hubiese suscrito el oportuno convenio.
-* En las oficinas de Correos y en las representaciones diplomáti-cas u oficinas consulares de España en el extranjero.
-* A través de la Sede electrónica del Ministerio del Interior.
-
 # Traspaso de acceso y privilegios herramientas
 
-* Traspaso acceso a las cuentas de email.
-  * Se necesita, por cada buzón, el email donde se enviará la nueva contraseña.
-  * Con esto se tendrá acceso al buzón de mail donde están todos los correos de ese buzón en la Junta saliente.
+* Compartir archivo KeePass de Dropbox con las contraseñas. Compartir la clave maestra por medio seguro¹.
+* Traspaso acceso a las cuentas de email: presidencia@es.python.org, tesoreria@es.python.org, etc.
+  * Solicitar al equipo de infraestructura cambiar las contraseñas de las cuentas y compartirlas por un medio seguro¹.
 * Compartir carpeta Google Drive Junta Directiva.
 * Dar acceso a libro de socios en la app de Django.
 * Cambiar el correo de OReilly.
@@ -45,3 +38,7 @@ TODO
 * Traspaso de poderes Telegram socios y general.
 
 # Knowledge Sharing y traspaso de know-how
+
+TODO
+
+¹ El medio seguro debe estar cifrado punto a punto: Whatsapp, chat secreto de Telegram, mail firmado con GPG...
