@@ -11,6 +11,8 @@ Una vez celebrada la Asamblea General y habiéndose aprobado la nueva Junta, en 
   - Solicitud firmada por uno de los representantes de la asociación
   - Acta de la reunión, o certificado del acta, por la que se haya elegido a los titulares de la Junta directiva, que ha de contener los  nombres,  apellidos,  nacionalidad,  domicilio,  número  de  documento de identidad, la fecha de nombramiento y las firmas de  los  titulares  vigentes.  También  se  requerirán  las  firmas  de los  titulares  salientes  o,  en  su  defecto,  justificación  sobre  la imposibilidad de aportarlas.
 
+Las plantillas de ambos documentos están adjuntos en el enlace del Ministerio de Interior anterior. Se pueden también consultar los documentos presentados en los cambios de Junta anteriores como referencia.
+
 Nota: La Junta entrante tiene validez desde el momento en el que se aprueba oficialmente el acta en el que es elegida. No es necesario esperar al cambio en el RNA para que la Junta entrante se pueda reunir y sus acuerdos sean válidos.
 
 Este trámite lo puede hacer la gestoría que tenemos contratada.
