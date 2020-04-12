@@ -1,3 +1,5 @@
+**IMPORTANTE: ESTE CÓDIGO DE CONDUCTA AÚN NO ESTÁ APROBADO, ES UNA VERSIÓN EN CURSO PENDIENTE DE REVISIÓN**
+
 ## Nuestro compromiso
 
 Nosotros y nosotras, como miembros/as, contribuyentes y administradores/as nos comprometemos a hacer de la participación en nuestra comunidad una experiencia libre de acoso para todo el mundo, independientemente de la edad, dimensión corporal, minusvalía visible o invisible, etnicidad, características sexuales, identidad y expresión de género, nivel de experiencia, educación, nivel socio-económico, nacionalidad, apariencia personal, raza, religión, o identidad u orientación sexual.
