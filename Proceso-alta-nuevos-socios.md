@@ -18,8 +18,8 @@ Asunto: Aprobación como socio en Python España
 
 Hola <NOMBRE>,
 
-¡Muchísimas gracias por animarte a asociarte a Python España! Con tu esfuerzo unido al del resto de los socios y socias vamos a conseguir que la comunidad crezca  más fuerte y más diversa.
+¡Muchísimas gracias por animarte a asociarte a Python España! Con tu esfuerzo unido al del resto de los socios y socias vamos a conseguir que la comunidad crezca más fuerte y más diversa.
 
-En la pasada reunión de la junta de Agosto se validó tu inscripción. Tu número de socio es el <NÚMERO DE SOCIO>. Recuerda que puedes consultar todas las actas en el siguiente [repositorio](https://github.com/python-spain/documentacion). Y que existen grupos de trabajo que nos permitirá hacer muchas más cosas. Si te quieres unir a algun grupo de trabajo eres más que bienvenido a través del [Discourse](https://comunidad.es.python.org/) de la asociación. 
+Tu número de socio es el <NÚMERO DE SOCIO>. Recuerda que puedes consultar todas las actas en el siguiente [repositorio](https://github.com/python-spain/documentacion). Y que existen grupos de trabajo que nos permitirán hacer muchas más cosas. Si te quieres unir a algún grupo de trabajo eres más que bienvenido a través del [Discourse](https://comunidad.es.python.org/) de la asociación. 
 
-En cualquier caso, gracias por colaborar con la comunidad. 
+En cualquier caso, gracias por colaborar con la comunidad. :)
