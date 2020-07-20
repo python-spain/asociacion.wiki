@@ -4,6 +4,7 @@ El propósito de este wiki es servir como espacio de documentación de proyectos
 * ¿Qué comisiones de trabajo hay?
   * PyConES - https://comunidad.es.python.org/c/asociacion/grupo-trabajo-pycones
   * Web - https://comunidad.es.python.org/t/grupo-de-trabajo-web/197/3
+  * Infra - https://comunidad.es.python.org/c/asociacion/gt-infraestructura
 
 * Enlace a las tareas en curso de cada una de ellas.
 
