@@ -27,8 +27,8 @@ TODO
 # Traspaso de acceso y privilegios herramientas
 
 * Compartir archivo KeePass de Dropbox con las contraseñas. Compartir la clave maestra por medio seguro¹.
-* Traspaso acceso a las cuentas de email: presidencia@es.python.org, tesoreria@es.python.org, etc.
-  * Solicitar al equipo de infraestructura cambiar las contraseñas de las cuentas y compartirlas por un medio seguro¹.
+* Crear cuenta de email personal para cada uno de los miembros de la nueva Junta.
+* Añadir las cuentas de email personal a los buzones compartidos de Junta, Tesorería, etc. que son grupos de Google.
 * Compartir carpeta Google Drive Junta Directiva.
 * Dar acceso a libro de socios en la app de Django.
 * Cambiar el correo de OReilly.
@@ -42,5 +42,3 @@ TODO
 # Knowledge Sharing y traspaso de know-how
 
 TODO
-
-¹ El medio seguro debe estar cifrado punto a punto: Whatsapp, chat secreto de Telegram, mail firmado con GPG...
