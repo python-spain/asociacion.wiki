@@ -18,26 +18,31 @@ Nota: La Junta entrante tiene validez desde el momento en el que se aprueba ofic
 Este trámite lo puede hacer la gestoría que tenemos contratada.
 
 # Firma electrónica de representante
-- Una vez resuelta favorablemente la solicitud anterior, la nueva Junta puede pedir al RNA un certificado que acredite la composición de la Junta Directiva.
-- Con este certificado, la Presidencia de la Junta entrante puede pedir cita en la AEAT para obtener la firma electrónica de representante.
+Cuando hablamos de representante nos referimos a la persona que está en Presidencia y es la que ostenta poderes para firmar documentos en nombre de la asociación.
+
+- Una vez resuelta favorablemente la solicitud de inscripción en el registro del RNA, la nueva Junta debe pedir al RNA un certificado que acredite la composición de la Junta Directiva.
+- A continuación se debe pedir un código para obtener la firma electrónica de representante de persona jurídica en la [web de la FNMT](https://www.sede.fnmt.gob.es/ca/certificados/certificado-de-representante/persona-juridica).
+- Con el certificado de la RNA y el código anterior _y en no más de 15 días desde la emisión del certificado_, la Presidencia de la Junta entrante puede pedir cita en la AEAT para acreditarse como representante. También es posible acreditar la identidad en una sucursal de Correos.
+- Una vez la AEAT lo revise todo, se recibirá una confirmación para descargar la firma electrónica.
+
+Este trámite también lo puede hacer la gestoría, aunque el paso de acreditar la identidad en oficina no lo quita nadie.
 
 # Cambiar personas apoderadas en el banco
 TODO
 
 # Traspaso de acceso y privilegios herramientas
 
-* Compartir archivo KeePass de Dropbox con las contraseñas. Compartir la clave maestra por medio seguro¹.
 * Crear cuenta de email personal para cada uno de los miembros de la nueva Junta.
 * Añadir las cuentas de email personal a los buzones compartidos de Junta, Tesorería, etc. que son grupos de Google.
-* Compartir carpeta Google Drive Junta Directiva.
+* Compartir unidad Google Drive Junta Directiva.
 * Dar acceso a libro de socios en la app de Django.
-* Cambiar el correo de OReilly.
+* ¿Cambiar el correo de conexión con O'Reilly?
 * Entrar en el canal de asociaciones de la PSF.
 * Traspaso de poderes cuentas Discourse (comunidad.es.python.org):
   - Marcar los nuevos usuarios como "Administrador" en su ficha de usuarios.
   - Añadirlos al grupo "Junta" para que puedan ver los mensajes de ese tema.
 * Traspaso de poderes en cuentas de GitHub.
-* Traspaso de poderes Telegram socios y general.
+* Traspaso de poderes Telegram socios, comunidades locales, general, y cualquier otro oficial.
 
 # Knowledge Sharing y traspaso de know-how
 
