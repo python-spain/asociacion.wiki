@@ -2,12 +2,12 @@
 2. Tesorería comprueba pago.
 3. Tesorería domicilia futuros pagos, si procede.
 4. Tesorería informa a Secretaría de alta, para incluirla en próxima reunión de Junta.
-5. Socio es aprobado en reunión de Junta.
-6. Secretaría inscribe socio en libro de socios.
-7. Secretaría envía "Mail alta" (ver plantilla) comunicando número de socio.
-8. Secretería da de alta socio en herramientas: 
+5. Secretaría inscribe socio en libro de socios digital.
+6. Secretaría envía "Mail alta" (ver plantilla) comunicando número de socio. ← esto quizá sea automático con portal
+7. Secretería da de alta socio en herramientas: 
 - Discourse. Desde el panel de administración, ir a Usuarios. Buscar el usuario y abrir su configuración. Dentro de la sección "Grupos", en el campo "Personalizado" añadir la persona al grupo "Socios".
 - Telegram socios. Si se desconoce el apodo de Telegram del nuevo socio o no se puede añadir directamente, pasarle el enlace de invitación al grupo por correo electrónico.
+8. Socia se anuncia y corrobora en acta de reunión de Junta.
 
 
 # Plantillas mails
