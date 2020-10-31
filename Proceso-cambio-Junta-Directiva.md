@@ -28,7 +28,24 @@ Cuando hablamos de representante nos referimos a la persona que está en Preside
 Este trámite también lo puede hacer la gestoría, aunque el paso de acreditar la identidad en oficina no lo quita nadie.
 
 # Cambiar personas apoderadas en el banco
-TODO
+
+Para Triodos Bank, pero otros bancos podría ser similar.
+
+***
+Para proceder a su renovación ó modificación, será necesario que nos remitan la documentación que se les indica a continuación:
+
+* Acta donde figure la composición actual de la Junta Directiva y los cargos a revocar, en caso de que los hubiese, así como su correspondiente inscripción en el Registro.
+* DNIs en vigor tanto de los apoderados como de los titulares reales informados en el ‘cuestionario para personas jurídicas’
+* Certificado de operativa bancaria donde se indiquen a las personas a renovar, incluir ó revocar. 
+* Sistema de firmas (necesario original).
+* Formulario de variación de datos para los casos de modificación de apoderados. (necesario original)
+* Cuestionario a cumplimentar por personas jurídicas (necesario original)
+* Formulario acuerdo datos personales para cada uno de los nuevos apoderados a incluir. (necesario original)
+
+Informarle que es posible que a demás de la documentación arriba citada tengamos que solicitarle otros documentos para la renovación de poderes, informándoles de la documentación necesaria a aportar.
+
+Puede enviar la documentación por correo postal o acudir a la delegación más cercana.
+***
 
 # Traspaso de acceso y privilegios herramientas
 
