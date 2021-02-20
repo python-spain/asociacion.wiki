@@ -42,28 +42,29 @@ Este trámite también lo puede hacer la gestoría, aunque el paso de acreditar 
 
 # Cambiar personas apoderadas en el banco
 
-Para Triodos Bank, pero otros bancos podría ser similar.
+Para Triodos Bank, pero otros bancos podría ser similar. Hay que llevar a una sucursal o enviar por correo lo siguiente:
 
 ***
-Para proceder a su renovación ó modificación, será necesario que nos remitan la documentación que se les indica a continuación:
-
-* Acta donde figure la composición actual de la Junta Directiva y los cargos a revocar, en caso de que los hubiese, así como su correspondiente inscripción en el Registro. <-- este es la solicitud y la resolución de la inscripción de la nueva junta en el RNA.
+* Acta donde figure la composición actual de la Junta Directiva y los cargos a revocar, en caso de que los hubiese.
+* Inscripción en el RNA de la nueva Junta Directiva. <-- este es la solicitud y la resolución de la inscripción de la nueva junta en el RNA.
 * DNIs en vigor tanto de los apoderados como de los titulares reales informados en el ‘cuestionario para personas jurídicas’
 * Certificado de operativa bancaria donde se indiquen a las personas a renovar, incluir ó revocar. 
 * Sistema de firmas (necesario original).
 * Formulario de variación de datos para los casos de modificación de apoderados. (necesario original)
 * Cuestionario a cumplimentar por personas jurídicas (necesario original)
 * Formulario acuerdo datos personales para cada uno de los nuevos apoderados a incluir. (necesario original)
-
-Informarle que es posible que a demás de la documentación arriba citada tengamos que solicitarle otros documentos para la renovación de poderes, informándoles de la documentación necesaria a aportar.
-
-Puede enviar la documentación por correo postal o acudir a la delegación más cercana.
-
 ***
 
-Solo los dos primeros documentos arriba indicados son "nuestros". El resto son documentos que el banco nos presenta y debemos rellenar. Hay una copia tanto de las plantillas como de los documentos presentados anterioremente en el Drive.
+Muy importante: todas las firmas deben ser originales manuscritas, NO vale con pegar una foto de la firma en los documentos.
+
+Solo los tres primeros documentos arriba indicados son "nuestros". El resto son documentos que el banco nos presenta y debemos rellenar. Hay una copia tanto de las plantillas como de los documentos presentados anterioremente en el Drive.
 
 Este trámite NO lo puede hacer la gestoría.
+
+Dirección Triodos:
+Triodos Bank NV S.E.
+Calle José Echegaray 5
+28232 Las Rozas, Madrid, España
 
 # Traspaso de acceso y privilegios herramientas
 
