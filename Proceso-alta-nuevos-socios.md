@@ -1,12 +1,13 @@
-1. Socio hace transferencia bancaria y envía sus datos alta@es.python.org con asunto "Alta nuevo socio".
+1. Socie hace transferencia bancaria y envía sus datos alta@es.python.org con asunto "Alta nuevo socio".
 2. Tesorería comprueba pago.
 3. Tesorería domicilia futuros pagos, si procede.
-4. Tesorería inscribe socio en libro de socios digital. Esto envía un mail de bienvenida automáticamente al socio con su número.
-5. Secretería da de alta socio en herramientas: 
+4. Tesorería inscribe socie en libro de socies digital. Esto envía un mail de bienvenida automáticamente al socie con su número.
+5. Secretería da de alta socie en herramientas: 
 - Discourse. Desde el panel de administración, ir a Usuarios. Buscar el usuario y abrir su configuración. Dentro de la sección "Grupos", en el campo "Personalizado" añadir la persona al grupo "Socios".
-- Telegram socios. Si se desconoce el apodo de Telegram del nuevo socio o no se puede añadir directamente, pasarle el enlace de invitación al grupo por correo electrónico.
+- Telegram socies. Si se desconoce el apodo de Telegram del nuevo socie o no se puede añadir directamente, pasarle el enlace de invitación al grupo por correo electrónico.
 - Github. Añadir a grupo "Miembros" de Python España.
-6. Socia se anuncia y corrobora en acta de reunión de Junta. En el acta solamente aparecerá el número, ningún dato personal.
+- Mailjet. Actualizar lista de Mailjet si procede (proceso descrito en Drive el documento Transferencia JD)
+6. Socie se anuncia y corrobora en acta de reunión de Junta. En el acta solamente aparecerá el número, ningún dato personal.
 
 
 # Plantillas mails
