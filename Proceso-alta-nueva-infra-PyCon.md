@@ -46,7 +46,7 @@ Volvemos a Cuenta -> Dominios -> Gestionar dominios o directamente: [GA](https:/
 ## Creando grupos
 Accediendo a GA -> Directorio -> Grupos o desde [aquí](https://admin.google.com/ac/groups)
 
-Eliminaremos los grupos que se hayan creado con nombres de grupos de trabajo como:
+Eliminaremos los grupos que se hayan creado con nombres de grupos de trabajo como (_cuestión de higiene_):
 * `contacto@2023.es.pycon.org`
 * `sponsors@2023.es.pycon.org`
 * ...
