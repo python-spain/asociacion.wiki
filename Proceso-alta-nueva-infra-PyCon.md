@@ -47,6 +47,7 @@ Volvemos a Cuenta -> Dominios -> Gestionar dominios o directamente: [GA](https:/
 Accediendo a GA -> Directorio -> Grupos o desde [aquí](https://admin.google.com/ac/groups)
 
 **NO BORRAR NINGÚN GRUPO DE TRABAJO HASTA QUE SE RATIFIQUE POR EL RESTO DE COMPAÑER@S.**
+
 Crear los grupos de trabajo con el nuevo subdominio y añadiendo los miembros que estarán en esta PyCon.
 
 _NOTA: Para que los correos se puedan recibir, deben contener los permisos de "Todos pueden publicar incluyendo personal externo"_
