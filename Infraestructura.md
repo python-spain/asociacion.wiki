@@ -1,6 +1,6 @@
 # Infraestructura
 
-Bienvenido spacewalker! En este documento recogemos los protocolos y procedimientos que se llevan a cabo del lado de la Esfera de la muerta en Python España.
+Bienvenido spacewalker! En este documento recogemos los protocolos y procedimientos que se llevan a cabo del lado de la Esfera de la muerte en Python España.
 
 ## Freshping
 Herramienta de monitorización que permite visualizar si la web ha estado caída/online y cuántas veces.
