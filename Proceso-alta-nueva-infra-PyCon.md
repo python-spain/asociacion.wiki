@@ -51,7 +51,7 @@ Eliminaremos los grupos que se hayan creado con nombres de grupos de trabajo com
 * `sponsors@2023.es.pycon.org`
 * ...
 Para recrearlos con el nuevo subdominio y añadiendo los miembros que estarán en esta PyCon.
-
+_NOTA: Para que los correos se puedan recibir, deben contener los permisos de "Todos pueden publicar incluyendo personal externo"_
 
 
 
