@@ -6,4 +6,4 @@ La configuración específica de la instalación está en `/var/discourse/contai
 
 El contenedor no tiene estado, para que pueda reiniciarse sin problemas. Las carpetas con datos (postgres, redis, logs) están mapeados mediante volúmenes al sistema host, a `/var/discourse/shared/standalone`.
 
-NOTA: Esto ahora se autogestiona por ASPL.es.
+**NOTA: Esto ahora se autogestiona por ASPL.es.**
