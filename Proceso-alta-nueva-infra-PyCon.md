@@ -1,8 +1,8 @@
 # CDMON
 Acceder a CDmon -> DNS -> pycon o através de este [enlace](https://admin.cdmon.com/es/dns/listado-registros?dades[dom]=pycon.org).
 
-### Registros A
-NOTA: Deberíamos tener los registros tal cuál.
+## Registros DNS
+_**NOTA**: Deberíamos tener los registros tal cuál._
 
 | Subdominio | Tipo de registro  |             HOST/VALUE               |  Prioridad   |
 |------------|-------------------|--------------------------------------|--------------|
